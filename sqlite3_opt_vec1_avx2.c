@@ -3,7 +3,7 @@
 // Use of this source code is governed by an MIT-style
 // license that can be found in the LICENSE file.
 
-//go:build sqlite_vec1 && amd64
+//go:build amd64
 
 // Like the amalgamation, disable assert() unless SQLITE_DEBUG is set.
 #if !defined(NDEBUG) && !defined(SQLITE_DEBUG)
